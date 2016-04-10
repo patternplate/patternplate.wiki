@@ -47,7 +47,7 @@ npm install --save react-router@>=1
 
 This yields the following structure in `node_modules`:
 
-```
+```bash
 node_modules
 |- react-router@>=1
 |- patternplate-client
