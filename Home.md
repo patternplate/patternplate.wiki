@@ -4,10 +4,6 @@ The patternplate wiki serves as place for additional documentation, getting star
 
 ## Upgrade guides
 ### Upgrade to version 0.16
-#### npm version
-- Following version 0.16 support for npm@2 has been dropped
-- Use npm@3
-
 #### Implicit imports
 - Implicit imports have been deprecated for all formats
 - Import dependencies explicitly
