@@ -1,7 +1,7 @@
 ## Default pattern configuration
 - patternplate historically shipped with a big and opinionated default `pattern.formats` configuration
 - The default pattern formats configuration is gone and is not replaced by an equivalent
-- All projects are affected
+- **All projects are affected**
 - If you used the default configuration extensively you can use the [legacy-defaults](https://github.com/sinnerschrader/patternplate-legacy-defaults) helper to use them with `1.0`
 
   ```js
@@ -33,7 +33,7 @@
 ## Default transforms configuration
 - patternplate historically shipped with a big and opinionated default `transforms` configuration
 - The default transforms configuration is gone and is not replaced by an equivalent
-- All projects are affected
+- **All projects are affected**
 - If you used the default configuration extensively you can use the [legacy-defaults](https://github.com/sinnerschrader/patternplate-legacy-defaults) helper to use them with `1.0`
 
   ```js
@@ -57,6 +57,7 @@
 ## Default transforms
 - All transforms mentioned in the removed `.transforms` configuration were dependencies of patternplate
 - patternplate now ships without any transforms
+- **All projects are affected**
 - Patternplate will try to load a npm package for each key found in the transforms config:
 
   ```js
@@ -77,6 +78,7 @@
 ## Removed build-archive task
 - The `build-archive` task was introduced to make archiving artifacts in folders containing variable basename fragments such as `bundles-v0.10.1-815ae98` easier
 - Removed the `build-archive` task without replacement
+- **All projects using `build-archive` are affected**
 - As build tasks no longer add fingerprinting such as git hashes or package versions to output directories you can use an external utility for archiving easily. 
 
   ```json
@@ -91,6 +93,7 @@
 ## Removed build-cache task
 - The `build-cache` tasks was intended to build a static cache written to `./.cache`. This cache was used when starting patternplate in `NODE_ENV=production`, making the interface performance suitable for production
 - The build-cache task has been removed without a direct replacement per se
+- **All projects deploying are Living Styleguide interface are affected**
 - The blessed approach to deploy the interface is to copy the artifacts of `patternplate-console build-interface` to a static webserver. Github Pages is supported, too:
 
   ```json
@@ -104,20 +107,26 @@
 ## Removed build "gateway" task
 - The `build` tasks bundled all available `patternplate-console` tasks into one
 - It has been removed without replacement
+- **All projects using `build` are affected**
 - Call available tasks as needed
 
 ## build-bundles builds to build/build-bundles instead of fingerprinted directory
 - The `build-bundles` task fingerprinted output directories in a schema like `bundles-${gitHash}-${npmVersion}`
 - It now builds to `build/build-bundles` and overwrites older artifacts
+- **All projects using `build-bundles` are affected**
 - Move former artifact out of the way if needed
 
 ## build-commonjs builds to build/build-commonjs
 - The `build-commonjs` task built to `distribution`
 - It now builds to `build/build-commonjs`
+- **All projects using `build-commonjs` are affected**
 
 ## Task configuration merging
+- The configuration used for build tasks used to be merged on the configuration found in `patterns.js` and `transforms.js`. 
+- Tasks no longer inherit the general patterns and transforms config
+- **All projects building technical artifacts are affected**
+- Configure `patterns` and `transforms` for each task:
 
-## Deployments
 
 ## Implicit imports 
 - The [former deprecation](https://github.com/sinnerschrader/patternplate/wiki/Upgrade-to-version-0.16) now throws
