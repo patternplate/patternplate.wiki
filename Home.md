@@ -3,10 +3,42 @@
 The patternplate wiki serves as place for additional documentation, getting started and troubleshooting guides that do not fit in the general documentation.
 
 ## Upgrade guides
+
+### Upgrade to version 1.0
+#### Default pattern configuration
+- The default pattern formats configuration is gone
+- All projects are affected
+
+#### Default transforms
+
+#### Tasks
+
+#### Task configuration merging
+
+#### Deployments
+
+#### Implicit imports 
+- The former deprecations now throw errors
+
+- You are affected
+- 
+
 ### Upgrade to version 0.16
 #### Implicit imports
-- Implicit imports have been deprecated for all formats
+- Implicit imports have been deprecated for all formats.
+  ```js
+  <div className="pattern-demo">
+    <Pattern /> {/* deprecated! */}
+  </div>
+  ```
+- You are affected
 - Import dependencies explicitly
+  ```js
+  import Pattern from 'Pattern'; // < do this!
+  <div className="pattern-demo">
+    <Pattern />
+  </div>
+  ```
 
 ## Troubleshooting
 
