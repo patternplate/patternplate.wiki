@@ -78,7 +78,7 @@
 ## Deployments
 
 ## Implicit imports 
-- The former deprecations now throw errors
+- The [former deprecation](https://github.com/sinnerschrader/patternplate/wiki/Upgrade-to-version-0.16) now throws
   ```js
   <div className="pattern-demo">
     <Pattern /> {/* throws! */}
