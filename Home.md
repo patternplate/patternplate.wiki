@@ -1,11 +1,11 @@
 # Patternplate
 
-The patternplate wiki serves as place for additional documentation, getting started and troubleshooting guides that do not fit in the general documentation.
+The patternplate wiki serves as place for additional documentation, getting started and troubleshooting guides that do not fit in the general documentation. 
 
 ## Upgrade guides
 
-* to version 1.0
-* to version 0.16
+* [to version 1.0](https://github.com/sinnerschrader/patternplate/wiki/Upgrade-to-version-1.0)
+* [to version 0.16](https://github.com/sinnerschrader/patternplate/wiki/Upgrade-to-version-0.16)
 
 
 ## Troubleshooting
