@@ -17,6 +17,7 @@ The patternplate wiki serves as place for additional documentation, getting star
   module.exports = merge({}, defaults.patterns, {});
   ```
 - **Recommended**: Provide explicit configuration instead
+
   ```js
   // configuration/patternplate-server/patterns.js
   module.exports = {
