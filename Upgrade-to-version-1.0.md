@@ -126,7 +126,8 @@
 - Tasks no longer inherit the general patterns and transforms config
 - **All projects building technical artifacts are affected**
 - Configure `patterns` and `transforms` for each task:
-  ```
+
+  ```js
   // configuration/patternplate-server/tasks.js
   module.exports = {
     'build-commonjs': {
