@@ -4,27 +4,9 @@ The patternplate wiki serves as place for additional documentation, getting star
 
 ## Upgrade guides
 
-* 
+* to version 1.0
+* to version 0.16
 
-### Upgrade to version 0.16
-#### Implicit imports
-- Implicit imports have been deprecated for all formats.
-
-  ```js
-  <div className="pattern-demo">
-    <Pattern /> {/* deprecated! */}
-  </div>
-  ```
-
-- You are affected
-- Import dependencies explicitly
-
-  ```js
-  import Pattern from 'Pattern'; // < do this!
-  <div className="pattern-demo">
-    <Pattern />
-  </div>
-  ```
 
 ## Troubleshooting
 
