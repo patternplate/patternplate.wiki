@@ -4,62 +4,7 @@ The patternplate wiki serves as place for additional documentation, getting star
 
 ## Upgrade guides
 
-### Upgrade to version 1.0
-#### Default pattern configuration
-- The default pattern formats configuration is gone
-- All projects are affected
-- If you used the default configuration extensively you can use the [legacy-defaults](https://github.com/sinnerschrader/patternplate-legacy-defaults) helper to use them with `1.0`
-
-  ```js
-  // configuration/patternplate-server/patterns.js
-  const defaults = require('patternplate-legacy-defaults');
-  const merge = require('lodash.merge');
-  module.exports = merge({}, defaults.patterns, {});
-  ```
-- **Recommended**: Provide explicit configuration instead
-
-  ```js
-  // configuration/patternplate-server/patterns.js
-  module.exports = {
-    formats: {
-      css: {
-        transforms: [] // pass css without transformation
-      },
-      jsx: {
-        displayName: 'Markup', // show as "Markup" in interface
-        transforms: ['react', 'react-to-markup'],
-      },
-      js: {
-        transforms: ['browserify']
-      }
-    }
-  };
-  ```
-
-#### Default transforms
-
-#### Tasks
-
-#### Task configuration merging
-
-#### Deployments
-
-#### Implicit imports 
-- The former deprecations now throw errors
-  ```js
-  <div className="pattern-demo">
-    <Pattern /> {/* throws! */}
-  </div>
-  ```
-
-- Import dependencies explicitly
-
-  ```js
-  import Pattern from 'Pattern'; // < do this!
-  <div className="pattern-demo">
-    <Pattern />
-  </div>
-  ```
+* 
 
 ### Upgrade to version 0.16
 #### Implicit imports
