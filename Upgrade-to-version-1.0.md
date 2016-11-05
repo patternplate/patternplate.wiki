@@ -1,3 +1,9 @@
+This is the upgrade guide for projects migrating from version `0.x` patternplate projects to `1.0`. 
+patternplate v1.0 contains the first breaking changes since patternplate `0.1`.
+
+* patternplate v1.0 is in the official support range
+* [Release notes](https://github.com/sinnerschrader/patternplate/releases/tag/v1.0.0)
+
 ## Default pattern configuration
 - patternplate historically shipped with a big and opinionated default `pattern.formats` configuration
 - The default pattern formats configuration is gone and is not replaced by an equivalent
