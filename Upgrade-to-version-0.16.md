@@ -1,10 +1,10 @@
 |:warning:||
 |:---:|---|
-| **Warning** | [patternplate 0.16](https://github.com/sinnerschrader/patternplate/releases/tag/v0.16.0) is no longer supported officially |
+| **Warning** | [patternplate 0.16](https://github.com/sinnerschrader/patternplate/releases/tag/v0.16.0) is no longer supported officially. Please migrate to an [active release](https://github.com/sinnerschrader/patternplate/wiki#supported-versions). |
 
-[patternplate 0.16](https://github.com/sinnerschrader/patternplate/releases/tag/v0.16.0)introduced the first deprecation of the project: Implicitly imported dependencies in `.jsx` files are no longer endorsed.
+[patternplate 0.16](https://github.com/sinnerschrader/patternplate/releases/tag/v0.16.0) introduced the first deprecation of the project: Implicitly imported dependencies in `.jsx` files are no longer endorsed.
 
-* patternplate v0.16 is not supported. The oldest supported version is [0.18](https://github.com/sinnerschrader/patternplate/releases/tag/v0.18.0)
+* patternplate v0.16 is not supported.
 * [Release notes](https://github.com/sinnerschrader/patternplate/releases/tag/v1.0.0)
 
 
