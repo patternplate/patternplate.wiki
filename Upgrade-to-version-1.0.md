@@ -139,6 +139,7 @@ patternplate v1.0 contains the first breaking changes since patternplate `0.1`.
     'build-bundles': {}
   };
   ```
+
 ## Task configuration merging
 - The configuration used for build tasks used to be merged on the configuration found in `patterns.js` and `transforms.js`. 
 - Tasks no longer inherit the general patterns and transforms config
