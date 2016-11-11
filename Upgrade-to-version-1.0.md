@@ -127,6 +127,18 @@ patternplate v1.0 contains the first breaking changes since patternplate `0.1`.
 - It now builds to `build/build-commonjs`
 - **All projects using `build-commonjs` are affected**
 
+## Task configuration locations
+- Tasks read configuration from various resources and merged them in the past
+- Tasks no longer read configuration from `${taskName}.js` or `build.js`, but use `tasks.js` instead
+- **All projects building technical artifacts are affected**
+- All task configurations goes into `tasks.js`:
+
+  ```
+  module.exports = {
+    'build-commonjs': {},
+    'build-bundles': {}
+  };
+  ```
 ## Task configuration merging
 - The configuration used for build tasks used to be merged on the configuration found in `patterns.js` and `transforms.js`. 
 - Tasks no longer inherit the general patterns and transforms config
