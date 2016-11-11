@@ -81,6 +81,17 @@ patternplate v1.0 contains the first breaking changes since patternplate `0.1`.
   npm install --save-dev patternplate-transform-react patternplate-transform-react-to-markup
   ```
 
+## Renamed all tasks 
+- The builtin `patternplate-console` tasks where available under wildly different naming schemes
+- The naming scheme now is `patternplate-console build-${taskName}`
+- **All projects using the `bundles` or `commonjs` tasks are affected**
+- Use tasks via their new names
+
+  | 0.x      | 1.x            |
+  |:---------|:---------------|
+  | commonjs | build-commonjs |
+  | bundles  | build-bundles  |
+
 ## Removed build-archive task
 - The `build-archive` task was introduced to make archiving artifacts in folders containing variable basename fragments such as `bundles-v0.10.1-815ae98` easier
 - Removed the `build-archive` task without replacement
