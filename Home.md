@@ -16,6 +16,10 @@ Guides to help with upgrading between patternplate versions and notable breaking
 * patternplate [to version 1.0](https://github.com/sinnerschrader/patternplate/wiki/Upgrade-to-version-1.0)
 * patternplate [to version 0.16](https://github.com/sinnerschrader/patternplate/wiki/Upgrade-to-version-0.16)
 
+## Technial documentation
+
+In depth documentation can be found in the [docs folder](https://github.com/sinnerschrader/patternplate/tree/master/documentation#patternplate-documentation)
+
 ## Troubleshooting
 
 Get help with specific, common and hard patternplate problems on the [Troubleshooting Page](https://github.com/sinnerschrader/patternplate/wiki/Troubleshooting)
