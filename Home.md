@@ -1,6 +1,6 @@
 # Patternplate
 
-The patternplate wiki serves as place for additional documentation, getting started and troubleshooting guides that do not fit in the general documentation. 
+This is the central hub for patternplate documentation containing links and commented references to other sources of information.
 
 ## Supported versions
 
