@@ -187,3 +187,20 @@ patternplate v1.0 contains the first breaking changes since patternplate `0.1`.
     <Pattern />
   </div>
   ```
+
+## Component auto mount
+- The configuration for auto mounting components was deduced from other config in the past
+- Auto mounting components need dedicated config now
+- **Projects taking advantage of auto mounting are affected**
+- Configure `patterns.mount`:
+
+  ```js
+  // configuration/patternplate-server/patterns.us
+  modulex.exports = {
+    mount: {
+      format: 'jsx',
+      name: 'Component',
+      transforms: ['babel', 'react-mount', 'browserify']
+    }
+  };
+  ```
